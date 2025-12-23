@@ -1,0 +1,19 @@
+name: AntiXray
+version: ${project.version}
+main: com.antixray.AntiXrayPlugin
+api-version: '1.21'
+author: AntiXray
+description: Prevents xray resource packs from revealing ores
+website: https://github.com/antixray
+
+commands:
+  antixray:
+    description: AntiXray command
+    usage: /antixray <reload|status>
+    permission: antixray.admin
+    aliases: [axr]
+
+permissions:
+  antixray.admin:
+    description: Access to AntiXray admin commands
+    default: op
